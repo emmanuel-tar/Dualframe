@@ -1,0 +1,11 @@
+{
+  "name": "DualFrame Camera",
+  "description": "Pro dual-frame camera capturing independent movable and resizable Landscape and Portrait photos and videos simultaneously.",
+  "requestFramePermissions": [
+    "CAMERA",
+    "RECORD_AUDIO"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
